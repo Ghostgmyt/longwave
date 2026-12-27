@@ -14,7 +14,7 @@ Ride the long waves beside a black hole. Every second out here is years at home,
 2. Open the `Longwave` folder and run `Longwave.exe`.
 3. Windows may warn that the publisher is unknown, because the game isn't signed. Choose **More info**, then **Run anyway**.
 
-The Windows version runs offline. The browser version needs WebGL 2 and downloads about 7 MB the first time.
+The Windows version works offline. When you are online it checks GitHub for a newer version and asks before updating; you can change that in Settings. The browser version needs WebGL 2 and downloads about 7 MB the first time.
 
 ## Controls
 
