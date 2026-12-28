@@ -2,7 +2,7 @@
 
 Ride the long waves beside a black hole. Every second out here is years at home, and your score is the year you reach.
 
-### [▶ Play it in your browser](https://ghostgmyt.github.io/longwave/)
+### [▶ Play it in your browser](https://ghostgmyt.github.io/longwave/) (Windows, Mac or Linux)
 
 ### [⬇ Download for Windows](https://github.com/Ghostgmyt/longwave/releases/latest/download/Longwave-win.zip)
 
@@ -27,9 +27,10 @@ The Windows version works offline. When you are online it checks GitHub for a ne
 | Flip | S or ↓ |
 | Barrel roll | Q / E |
 | Look behind | C |
+| Skip a film | Hold Space |
 | Pause | P or Esc |
 
-Hold to dive down a wave, then let go to fly off the next one. You can change every key except Esc on the Controls page. If it runs slowly, pick a lower quality in Settings.
+Hold to dive down a wave, then let go to fly off the next one. If you will land short of it, hold W to dive through, and let go to burst out. You can change every key except Esc on the Controls page. If it runs slowly, pick a lower quality in Settings.
 
 ## Copyright
 
